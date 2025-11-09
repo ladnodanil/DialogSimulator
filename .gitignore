@@ -1,0 +1,65 @@
+# Виртуальное окружение Python
+myvenv/
+venv/
+env/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Распространяемые файлы
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Установщик pip
+pip-delete-this-directory.txt
+
+# Единицы тестирования
+.pytest_cache/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Среды разработки
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Файлы окружения
+.env
+.env.local
+.env.production
