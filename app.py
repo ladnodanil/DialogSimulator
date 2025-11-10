@@ -579,5 +579,20 @@ class App(customtkinter.CTk):
         avg_time = np.mean(results)
         min_time = np.min(results)
         max_time = np.max(results)
+        self.text = customtkinter.CTkTextbox(self.sidebar_frame_right, width=400, height=120)
+        self.text.grid(row=10, column=0, padx=10, pady=10, sticky="nsew")
+
+        avg_time = np.mean(results)
+        min_time = np.min(results)
+        max_time = np.max(results)
+
+        output_text = (
+            f"Среднее время: {avg_time:.2f}\n"
+            f"Минимальное время: {min_time:.2f}\n"
+            f"Максимальное время: {max_time:.2f}"
+        )
+
+        self.text.delete("1.0", "end") 
+        self.text.insert("end", output_text)
         print(f"Среднее время: {avg_time:.2f}, Минимальное: {min_time:.2f}, Максимальное: {max_time:.2f}")
 
